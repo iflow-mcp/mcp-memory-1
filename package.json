@@ -1,16 +1,20 @@
 {
-  "name": "mcp-memory",
+  "name": "@iflow-mcp/mcp-memory",
   "version": "1.0.0",
   "type": "module",
   "description": "MCP server with mem0 integration for long-term memory using PostgreSQL and pgvector",
   "main": "src/server.js",
+  "bin": {
+    "mcp-memory": "./src/server.js"
+  },
   "scripts": {
     "start": "node src/server.js",
     "dev": "nodemon src/server.js"
   },
   "dependencies": {
-    "dotenv": "^16.4.5",
+    "@modelcontextprotocol/sdk": "^1.24.3",
     "@xenova/transformers": "^2.15.1",
+    "dotenv": "^16.4.5",
     "pg": "^8.11.3"
   },
   "devDependencies": {

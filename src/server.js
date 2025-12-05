@@ -1,3 +1,5 @@
+#!/usr/bin/env node
+
 import pg from 'pg';
 import { pipeline } from '@xenova/transformers';
 import { promises as fs } from 'fs';
